@@ -122,7 +122,7 @@ sudo apt install jq
 
 ## 许可证
 
-MIT License
+Apache License 2.0
 
 ## 相关项目
 
